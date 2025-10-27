@@ -1,5 +1,6 @@
 from cal_fun import add, subtract, division 
 from mul import multiply
+from area import cal_area
 def main():
     print('Welcome to the main function!')
     print("""
@@ -8,6 +9,7 @@ def main():
           1.Add
           2. Subtract   
           3. multiply
+          4. division
     """)
     
     user_input = input("select Function")
@@ -34,4 +36,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-     
