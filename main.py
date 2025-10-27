@@ -1,4 +1,4 @@
-from cal_fun import add, subtract
+from cal_fun import add, subtract, division 
 from mul import multiply
 def main():
     print('Welcome to the main function!')
@@ -24,6 +24,9 @@ def main():
     elif user_input == '3':
         result = multiply(a , b)
         print(f"The product of {a} and {b} is {result}")
+    elif user_input == '4':
+        result = division(a , b)
+        print(f"The division of {a} by {b} is {result}")
     else:
         print("Invalid input. Please select a valid option.")           
         
