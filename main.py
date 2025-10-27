@@ -1,4 +1,5 @@
 from cal_fun import add, subtract
+from mul import multiply
 def main():
     print('Welcome to the main function!')
     print("""
@@ -6,7 +7,7 @@ def main():
           \nSelect the function from the given options
           1.Add
           2. Subtract   
-                 
+          3. multiply
     """)
     
     user_input = input("select Function")
@@ -20,6 +21,9 @@ def main():
     elif user_input == '2':
         result = subtract(a,b)
         print(f"The difference between {a} and {b} is {result}")
+    elif user_input == '3':
+        result = multiply(a , b)
+        print(f"The product of {a} and {b} is {result}")
     else:
         print("Invalid input. Please select a valid option.")           
         
