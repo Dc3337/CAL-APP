@@ -1,5 +1,6 @@
 from cal_fun import add, subtract
 from mul import multiply
+from area import cal_area
 def main():
     print('Welcome to the main function!')
     print("""
@@ -24,6 +25,9 @@ def main():
     elif user_input == '3':
         result = multiply(a , b)
         print(f"The product of {a} and {b} is {result}")
+    elif user_input == '4':
+        result = cal_area(a , b)
+        print(f"The area is {result}")
     else:
         print("Invalid input. Please select a valid option.")           
         
